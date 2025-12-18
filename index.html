@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>紀炫賓的作品集 | Personal Portfolio</title>
+    <meta name="description" content="A innovative personal portfolio showcasing my web development projects.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=Noto+Sans+TC:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">PORTFOLIO<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#about">關於我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">作品集</a></li>
+                <li><a href="#contact">聯絡</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="greeting">Hello, 我是</span>
+                <h1 class="hero-title">紀炫賓 <br> <span class="highlight">Web Developer</span></h1>
+                <p class="hero-subtitle">我專注於打造極致的網頁體驗，結合美學設計與強大的前端技術。</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">查看作品</a>
+                    <a href="#contact" class="btn btn-outline">聯絡我</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in-up delay-200">
+                <div class="blob-wrapper">
+                    <div class="blob"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">關於我 <span class="subtitle-text">About Me</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text fade-in-left">
+                    <h3>熱愛探索新技術的開發者</h3>
+                    <p>我是一名熱衷於網頁開發的學生，喜歡將創意轉化為實際的數位產品。在程式碼的世界裡，我不斷追求更簡潔的架構與更流暢的使用者體驗。</p>
+                    <p>除了編寫程式，我也涉獵 UI/UX 設計，確保做出來的產品不僅能用，更好用。</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">完成專案</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">年開發經驗</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-cards fade-in-right">
+                    <div class="feature-card">
+                        <i class="fas fa-code"></i>
+                        <h4>Clean Code</h4>
+                        <p>注重程式碼可讀性與維護性</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-layer-group"></i>
+                        <h4>Responsive</h4>
+                        <p>完美適配各種裝置螢幕</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">技能專長 <span class="subtitle-text">My Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                <!-- Skill Item 1 -->
+                <div class="skill-card fade-in-up">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <!-- Skill Item 2 -->
+                <div class="skill-card fade-in-up delay-100">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3 / SCSS</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <!-- Skill Item 3 -->
+                <div class="skill-card fade-in-up delay-200">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <!-- Skill Item 4 -->
+                <div class="skill-card fade-in-up delay-300">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>RWD Design</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">精選作品 <span class="subtitle-text">Portfolio</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card fade-in-up">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <!-- CSS Gradient Placeholder -->
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>電子商務網站</h3>
+                        <p class="project-desc">一個具有完整購物車功能的響應式電商介面。</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JS</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card fade-in-up delay-100">
+                    <div class="project-image"
+                        style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);">
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>天氣查詢 App</h3>
+                        <p class="project-desc">即時串接氣象 API，顯示各地天氣概況。</p>
+                        <ul class="tags">
+                            <li>API</li>
+                            <li>Fetch</li>
+                            <li>Async</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card fade-in-up delay-200">
+                    <div class="project-image" style="background: linear-gradient(to top, #30cfd0 0%, #330867 100%);">
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>待辦事項清單</h3>
+                        <p class="project-desc">支援 LocalStorage 儲存功能的任務管理工具。</p>
+                        <ul class="tags">
+                            <li>DOM</li>
+                            <li>Storage</li>
+                            <li>CRUD</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container contact-container">
+            <div class="contact-box fade-in-up">
+                <h2>與我聯絡</h2>
+                <p>有任何合作機會或問題？歡迎寄信給我！</p>
+                <a href="mailto:jixuanbin1@gmail.com" class="email-link">jixuanbin1@gmail.com</a>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 紀炫賓. Designed & Built with <i class="fas fa-heart"></i></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
